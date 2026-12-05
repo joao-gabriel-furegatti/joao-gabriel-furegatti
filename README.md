@@ -1,8 +1,3 @@
-<div align="center">
-  <img height="165" src="./profile/stats.svg" />
-  <img height="165" src="./profile/top-langs.svg" />
-</div>
-
 ## 👋 Hi there
 
 I'm John, a developer with a background in ERP systems.
